@@ -1,0 +1,12 @@
+.DS_Store
+.ipynb_checkpoints/
+
+# Files above GitHub's 100 MB limit (kept locally, excluded from repo)
+IOWA.sql_2026-01-20-1444.csv
+IOWA.sql_2026-02-10-1739.csv
+raw_transactions.csv
+transactions_cleaned.csv
+transactions_cleaned_new.csv
+tcf_transactions_cleaned.csv
+order_level_data.csv
+product_level_data.csv
